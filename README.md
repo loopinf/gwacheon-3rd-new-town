@@ -11,6 +11,9 @@
 
 ## 구성
 - `data/source-pack.md` — 블록 데이터, 기준점 좌표, 원도면 출처, 검증 체크리스트
+- `map/index.html` — 블록 지도 페이지: 격자 도식 / 실제 지도 / 입체(세대수 비례 높이) 보기
+- `data/geo/blocks.geojson` — 공동·주상복합 16개 블록 폴리곤 (블록명, 유형, 세대수, 면적, 용적률, 위치 신뢰도). 참고용 근사
+- `data/geo/gcps.csv`, `docs/georef-report.md` — 기준점·변환식·잔차·검증 결과(도로 겹침, 면적 비교, 확인 못 한 블록)
 - `docs/georef-prompt.md` — 블록 지도를 실제 지도에 정확히 얹기 위한 지오레퍼런싱 작업 프롬프트
 - `docs/2026-12-17-wirye-line-update.md` — 위례과천선 의왕 연장 미확정 확인, 12/18 심의 예정
 - `docs/launch-pack.md` — 공개·광고 채널 준비 자료
