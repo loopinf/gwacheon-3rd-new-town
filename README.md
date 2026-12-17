@@ -10,6 +10,10 @@
 - 통합공공임대 2,080 / 민간분양+주상복합 2,879 / 민간임대 458 / 단독주택 380
 
 ## 구성
+- `AGENTS.md` — 에이전트 작업 규칙(절대 규칙, 9단계 절차와 통과 조건, 검증 함정, 환경 대처). 다른 지구에도 그대로 씀
+- `playbook/district-start-prompt.md` — 새 지구 시작 프롬프트 템플릿과 후속 요청 문장
+- `tools/` — 지구 무관 공용 도구: `georef.py`(GCP 변환식·잔차), `validate_blocks.py`(숫자·면적·관통 검증), `overlay_check.py`(원도면 대조 이미지), `shot.py`(헤드리스 스크린샷·콘솔 오류), `to_artifact.py`(아티팩트용 변환)
+- `data/geo/transform.json`, `data/geo/plan-landuse-gcuc.png` — 최종 변환식과 원도면 이미지
 - `data/source-pack.md` — 블록 데이터, 기준점 좌표, 원도면 출처, 검증 체크리스트
 - `map/index.html` — 블록 지도 페이지: 격자 도식 / 실제 지도 / 입체(세대수 비례 높이) 보기
 - `data/geo/blocks.geojson` — 공동·주상복합 16개 블록 폴리곤 (블록명, 유형, 세대수, 면적, 용적률, 위치 신뢰도). 참고용 근사
